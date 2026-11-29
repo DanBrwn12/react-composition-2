@@ -1,0 +1,379 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #fff;
+  color: #1b1b1b;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Верхняя часть страницы */
+
+.top-section {
+  display: grid;
+  grid-template-columns: minmax(0, 520px) 240px;
+  gap: 24px;
+  margin-left: 116px;
+  margin-bottom: 24px;
+}
+
+.news-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.news-tabs,
+.search-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.news-tabs a,
+.search-navigation a,
+.widget-heading a,
+.promo-title {
+  color: #1866bf;
+}
+
+.news-tabs a:first-child {
+  font-weight: 700;
+}
+
+.news-date,
+.muted,
+.program-source {
+  color: #999;
+}
+
+.news-date {
+  font-size: 11px;
+}
+
+.news-list,
+.simple-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.news-list {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.news-item {
+  display: flex;
+  gap: 9px;
+  align-items: start;
+}
+
+.news-icon {
+  width: 14px;
+  flex: none;
+  font-size: 12px;
+}
+
+.currency-rates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.currency-rate {
+  display: inline-flex;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+/* Промоблок */
+
+.promo-block {
+  align-self: center;
+}
+
+.promo-image {
+  width: 80px;
+  height: 80px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  background: #21523d;
+  color: #fff;
+  font-size: 30px;
+  font-style: italic;
+  transform: rotate(-12deg);
+}
+
+.promo-title {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.promo-block p {
+  margin: 7px 0 0;
+}
+
+/* Поиск */
+
+.search-section {
+  margin-bottom: 20px;
+}
+
+.search-navigation {
+  margin: 0 0 8px 116px;
+  font-size: 16px;
+}
+
+.search-bar {
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr);
+  align-items: center;
+}
+
+.search-logo {
+  white-space: nowrap;
+  font-size: 34px;
+  letter-spacing: -2px;
+}
+
+.search-logo span {
+  color: #e51e26;
+}
+
+.search-input-row {
+  display: flex;
+  min-width: 0;
+  height: 38px;
+  border: 2px solid #ffcc39;
+}
+
+.search-input-row input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  padding: 0 10px;
+  font: inherit;
+}
+
+.search-input-row button {
+  padding: 0 20px;
+  border: 0;
+  background: #ffcc39;
+  font: inherit;
+  cursor: default;
+}
+
+.search-hint {
+  margin: 8px 0 0 116px;
+}
+
+.search-hint span {
+  color: #999;
+}
+
+/* Рекламный баннер */
+
+.ad-banner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 105px;
+  margin: 0 0 26px 116px;
+  overflow: hidden;
+  background: linear-gradient(110deg, #193e54, #171e35 38%, #6b2733 75%, #171f2b);
+  color: #fff;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.ad-label {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 10px;
+  opacity: 0.75;
+}
+
+.ad-title {
+  font-size: 30px;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.ad-subtitle {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffe087;
+}
+
+/* Нижние виджеты */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 240px 240px minmax(0, 1fr);
+  gap: 20px;
+  margin-left: 116px;
+}
+
+.dashboard-column {
+  display: grid;
+  align-content: start;
+  gap: 26px;
+  min-width: 0;
+}
+
+.widget-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.widget-badge {
+  padding: 4px 7px;
+  background: #75a9f2;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.weather-content {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.weather-icon {
+  font-size: 26px;
+}
+
+.weather-temp {
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.simple-list {
+  display: grid;
+  gap: 8px;
+}
+
+.simple-list li {
+  line-height: 1.45;
+}
+
+.map-link {
+  display: inline-block;
+  margin-top: 1px;
+}
+
+.program-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.program-title,
+.program-time {
+  white-space: nowrap;
+}
+
+.program-source {
+  font-size: 12px;
+}
+
+.play-icon {
+  color: #75a9f2;
+  font-size: 11px;
+}
+
+/* Адаптивность */
+
+@media (max-width: 860px) {
+  .top-section,
+  .dashboard,
+  .ad-banner,
+  .search-navigation,
+  .search-hint {
+    margin-left: 0;
+  }
+
+  .search-bar {
+    grid-template-columns: 110px minmax(0, 1fr);
+  }
+
+  .dashboard {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .top-section {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-block {
+    display: none;
+  }
+
+  .search-bar {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .search-logo {
+    font-size: 29px;
+  }
+
+  .dashboard {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .dashboard-column {
+    gap: 25px;
+  }
+
+  .news-heading {
+    gap: 5px;
+  }
+
+  .ad-banner {
+    min-height: 85px;
+  }
+}
